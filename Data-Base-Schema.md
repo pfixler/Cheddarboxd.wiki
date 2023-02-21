@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/112025827/220403089-f4d8518a-6018-4bc8-820d-b0f6cfa84ed6.png)
+![image](https://user-images.githubusercontent.com/112025827/220422133-c4a670cf-e76f-49ea-b6bc-b7641efbff32.png)
+
 
 
 
@@ -36,27 +37,12 @@ Table reviews {
   user_id int
   movie_id int
   rating float(2)
+  like boolean
   content varchar(1000)
   created_at timestamp
   updated_at timestamp
 }
 
-Table watched {
-  id int [pk, increment]
-  user_id int
-  movie_id int
-  created_at timestamp
-}
-
-Ref: "users"."id" < "reviews"."user_id"
-
-Ref: "movies"."id" < "reviews"."movie_id"
-
-Ref: "movies"."id" < "watched"."movie_id"
-
-Ref: "users"."id" < "watched"."user_id"
-
-//not yet
 Table lists {
   id int [pk, increment]
   user_id int
@@ -76,8 +62,25 @@ Table lists_movies {
   updated_at timestamp
 }
 
+Ref: "users"."id" < "reviews"."user_id"
+
+Ref: "movies"."id" < "reviews"."movie_id"
+
 Ref: "movies"."id" < "lists_movies"."movie_id"
 
 Ref: "lists"."id" < "lists_movies"."list_id"
 
 Ref: "users"."id" < "lists"."user_id"
+
+
+//not yet
+Table watched {
+  id int [pk, increment]
+  user_id int
+  movie_id int
+  created_at timestamp
+}
+
+Ref: "movies"."id" < "watched"."movie_id"
+
+Ref: "users"."id" < "watched"."user_id"
