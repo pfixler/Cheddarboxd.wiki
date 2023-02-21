@@ -12,8 +12,6 @@ Table users {
   first_name varchar(50)
   last_name varchar(50)
   email email
-  location varchar(50)
-  website varchar(50)
   bio varchar(500)
   created_at timestamp
   updated_at timestamp
@@ -49,9 +47,7 @@ Table lists {
   id int [pk, increment]
   user_id int
   description varchar(1000)
-  tags varchar(500)
   public_list boolean
-  ranked_list boolean
   created_at timestamp
   updated_at timestamp
 }
