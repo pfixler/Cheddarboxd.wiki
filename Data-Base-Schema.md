@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/112025827/220216126-6d8318f8-1494-47fe-91d5-acbddbfc6356.png)
+![image](https://user-images.githubusercontent.com/112025827/220219770-3f8a5be1-cea9-443d-9340-e735c80844c1.png)
+
 
 
 Table users {
@@ -53,19 +54,30 @@ Table lists {
 
 Table lists_movies {
   id int [pk, increment]
-  movies_id int
-  lists_id int
+  movie_id int
+  list_id int
   created_at timestamp
   updated_at timestamp
 }
 
+Table watched {
+  id int [pk, increment]
+  user_id int
+  movie_id int
+  created_at timestamp
+}
 
-Ref: "movies"."id" < "lists_movies"."movies_id"
 
-Ref: "lists"."id" < "lists_movies"."lists_id"
+Ref: "movies"."id" < "lists_movies"."movie_id"
+
+Ref: "lists"."id" < "lists_movies"."list_id"
 
 Ref: "users"."id" < "reviews"."user_id"
 
 Ref: "movies"."id" < "reviews"."movie_id"
 
 Ref: "users"."id" < "lists"."user_id"
+
+Ref: "movies"."id" < "watched"."movie_id"
+
+Ref: "users"."id" < "watched"."user_id"
