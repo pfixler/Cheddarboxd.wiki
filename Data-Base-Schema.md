@@ -1,3 +1,5 @@
+### Movies table is subject to change, still not totally sure how importing from a REST API works
+
 ![image](https://user-images.githubusercontent.com/112025827/220439148-9882f9fa-d9c9-429e-bb89-ddc12f1d834a.png)
 
 
