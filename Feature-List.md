@@ -24,8 +24,6 @@
 * Logged in users can update reviews that they have made
 * Logged in users can delete reviews that they have made
 
-## Additional Features
-
 ### 5. Watched list
 * Logged in users can add movies to their watched list
 * Logged in users can delete movies from their watched list
@@ -37,13 +35,12 @@
 * Logged in users can view a list of users who they are following
 * Users can view a list of users who are following a user
 
-### 7. Likes
-* Logged in users can add likes to movies, reviews, and other (future) features
-* Logged in users can remove likes that they have made
-* Users can view list of liked movies, reviews, and other (future) features made by a user
+## Bonus Features
 
-### 8. Rating 
-* Logged in users can add a rating to watched movies
-* Logged in users can update ratings they have made
-* Logged in users can delete ratings they have made
-* Users can view ratings made by users
+### 7. Likes
+* Logged in users can add likes to movies, reviews, and lists
+* Logged in users can remove likes that they have made
+* Users can view list of liked movies, reviews, and lists made by a user
+
+### 8. Search
+* Users can search for movies, user profiles, and lists by name
