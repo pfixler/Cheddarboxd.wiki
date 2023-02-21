@@ -8,7 +8,7 @@
 * Logged in users can update their profile
 * Logged in users can delete their profile
 
-### 2. Movies (not a real feature and subject to additional functionality)
+### 2. Movies (not a real feature and subject to additional functionality such as searching)
 * Users can view list of all movies on the site
 
 ### 3. Watched list
