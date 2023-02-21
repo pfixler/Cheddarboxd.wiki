@@ -6,7 +6,7 @@
 * Users can use a demo login to test the site features
 
 ### 2. Movies
-* Users can view movies 
+* Users can view list of all movies on the site (potential search functionality)
 
 ### 3. Watched list
 * Logged in users can add movies to their watched list
