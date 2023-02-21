@@ -1,3 +1,8 @@
 ## Reviews
 
-### Sign Up
+### Create Reviews
+### Read Reviews
+### Update Reviews
+### Delete Reviews
+
+
