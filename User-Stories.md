@@ -1,12 +1,15 @@
 ## Reviews
 
 ### Create Reviews
+* 
 ### Read Reviews
 ### Update Reviews
 ### Delete Reviews
 
-## Watched 
+## Lists 
 
-### Read Watched
-### Update Watched
+### Create Lists
+### Read Lists
+### Update Lists
+### Delete Lists
 
