@@ -36,6 +36,8 @@ Table reviews {
   id int [pk, increment]
   user_id int
   movie_id int
+  watched boolean
+  watch_date
   rating float(2)
   like boolean
   content varchar(1000)
