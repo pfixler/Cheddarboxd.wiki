@@ -24,10 +24,10 @@
 * Logged in users can update reviews that they have made
 * Logged in users can delete reviews that they have made
 
-### 5. Watched
-* Logged in users can add movies to their watched list
-* Logged in users can delete movies from their watched list
-* Users can view the watched list of a user
+### 5. Watchlist
+* Logged in users can add movies to their watchlist
+* Logged in users can delete movies from their watchlist
+* Users can view the watchlist of a user
 
 ### 6. Follows
 * Logged in users can follow other users
