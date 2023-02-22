@@ -1,4 +1,5 @@
 ### Movies table is subject to change, still not totally sure how importing from a REST API works
+* Edit: got spooked by importing api data and just took a static chunk of data (23 cheese related movies to be exact) and put it in my seeder
 
 ![image](https://user-images.githubusercontent.com/112025827/220439148-9882f9fa-d9c9-429e-bb89-ddc12f1d834a.png)
 
