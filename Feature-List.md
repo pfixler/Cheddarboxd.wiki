@@ -11,18 +11,18 @@
 ### 2. Movies (not a real feature and subject to additional functionality such as searching)
 * Users can view list of all movies on the site
 
-### 3. Lists 
-* Logged in users can create lists of movies (usually defined by some commonality like "sad movies")
-* Logged in users can update lists
-* Logged in users can delete lists
-* Users can view lists made by a user
-
-### 4. Reviews 
+### 3. Reviews 
 * Logged in users can create a review on a movie
 * Users can view the reviews left on a movie
 * Users can view all the reviews made by a user
 * Logged in users can update reviews that they have made
 * Logged in users can delete reviews that they have made
+
+### 4. Lists 
+* Logged in users can create lists of movies (usually defined by some commonality like "sad movies")
+* Logged in users can update lists
+* Logged in users can delete lists
+* Users can view lists made by a user
 
 ### 5. Watchlist
 * Logged in users can add movies to their watchlist
